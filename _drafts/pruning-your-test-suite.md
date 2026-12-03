@@ -5,6 +5,7 @@ category:
 - ruby
 - testing
 - AI
+byline: Researched and drafted using AI, edited by me
 ---
 I love working test first. A failing test gives me something to aim at, and once it passes it sticks around to make sure I don't break that behavior later. But I've noticed something about the suites I work in as they get older: they grow and grow, and not all of that growth is healthy. Some tests don't really test much (a test that visits a page just to check that it's there, or one that asserts a model has an attribute). Others test the exact same rule three times at three different levels. And somewhere along the way, a lot of the edge-case testing ended up in slow browser tests that boot Chrome to check how a word gets pluralized.
 
