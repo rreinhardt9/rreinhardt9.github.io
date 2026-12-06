@@ -32,7 +32,7 @@ If a test fits neither, it stays.
 
 ## Trying It By Hand First
 
-Before writing anything down, I wanted to try this on real code that had some history to it. I picked one flow in an older app at work, returning a book, and went through every test that touched it: browser tests, request specs, and unit specs. That came to 11 files and about 1,700 lines.
+Before writing anything down, I wanted to try this on real code that had some history to it. I picked one flow in an older app at work, let's call it "returning a book" (I'm changing the domain specifics to protect the identity and information of the actual app), and went through every test that touched it: browser tests, request specs, and unit specs. That came to 11 files and about 1,700 lines.
 
 The first thing I learned is that you have to look at the whole flow at once. Read in isolation, almost every file looked reasonable! The problems only showed up when I laid out each behavior against the levels that tested it. Here's what that looks like, using an invented library app where members borrow and return books:
 
